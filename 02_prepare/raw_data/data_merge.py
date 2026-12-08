@@ -4,18 +4,18 @@ import sqlite3
 
 #list datasets
 print("Starting to parse through datasets")
-df1 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202401-divvy-tripdata.csv")
-df2 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202402-divvy-tripdata.csv")
-df3 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202403-divvy-tripdata.csv")
-df4 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202404-divvy-tripdata.csv")
-df5 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202405-divvy-tripdata.csv")
-df6 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202406-divvy-tripdata.csv")
-df7 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202407-divvy-tripdata.csv")
-df8 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202408-divvy-tripdata.csv")
-df9 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202409-divvy-tripdata.csv")
-df10 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202410-divvy-tripdata.csv")
-df11 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202411-divvy-tripdata.csv")
-df12 =pd.read_csv("C:/Users/EL/Desktop/2024_data/202412-divvy-tripdata.csv")
+df1 =pd.read_csv("/2024_data/202401-divvy-tripdata.csv")
+df2 =pd.read_csv("/2024_data/202402-divvy-tripdata.csv")
+df3 =pd.read_csv("/2024_data/202403-divvy-tripdata.csv")
+df4 =pd.read_csv("/2024_data/202404-divvy-tripdata.csv")
+df5 =pd.read_csv("/2024_data/202405-divvy-tripdata.csv")
+df6 =pd.read_csv("/2024_data/202406-divvy-tripdata.csv")
+df7 =pd.read_csv("/2024_data/202407-divvy-tripdata.csv")
+df8 =pd.read_csv("/2024_data/202408-divvy-tripdata.csv")
+df9 =pd.read_csv("/2024_data/202409-divvy-tripdata.csv")
+df10 =pd.read_csv("/2024_data/202410-divvy-tripdata.csv")
+df11 =pd.read_csv("/2024_data/202411-divvy-tripdata.csv")
+df12 =pd.read_csv("/2024_data/202412-divvy-tripdata.csv")
 
 
 #create where your database to be placed
