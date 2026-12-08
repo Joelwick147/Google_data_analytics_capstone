@@ -4,5 +4,12 @@ data/processed_data
 ~$*.xlsx
 ~$*.xls
 __pycache__/
+*.pyc
+.venv/
+goo/
 .ipynb_checkpoints/
 .vscode/
+.idea/
+*.db
+*.sqlite
+*.sqlite3
