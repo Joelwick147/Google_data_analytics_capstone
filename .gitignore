@@ -13,3 +13,4 @@ goo/
 *.db
 *.sqlite
 *.sqlite3
+*.png
