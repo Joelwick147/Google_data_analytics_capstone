@@ -80,7 +80,7 @@ Segmenting ride volume and duration across the seven days of the week (`rides_by
 
 ---
 
-## 5. Top Strategic Recommendations
+## Top Strategic Recommendations
 1. **Introduce a Weekend & Seasonal Membership Tier:** Create a lower-cost *Weekend-Only* or *Summer Pass* option tailored to leisure riders who rarely ride Monday–Friday.
 2. **Geo-Targeted Station & In-App Campaigns:** Place QR-code signage and trigger geo-fenced mobile ads at the top 10 casual waterfront stations showing riders how an annual pass pays for itself after just a few 30-minute rides.
 3. **Spring "Multi-Ride" Conversion Offer:** Launch a targeted promotional campaign in April and May offering a discounted first month to casual riders who complete 3 or more rides within a 30-day window.
